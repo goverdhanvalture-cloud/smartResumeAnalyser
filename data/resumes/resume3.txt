@@ -1,0 +1,4 @@
+Michael Brown
+Skills: Python, Deep Learning, Pandas, Numpy
+Experience: 1 year as ML Intern
+Education: M.Sc in Data Science

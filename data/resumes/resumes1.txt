@@ -1,0 +1,4 @@
+John Doe
+Skills: Python, Data Analysis, Machine Learning
+Experience: 2 years as Data Analyst
+Education: B.Sc in Computer Science

@@ -1,0 +1,5 @@
+David Wilson
+Skills: Python, SQL, Machine Learning, Communication
+Experience: 3 years as Data Engineer
+Education: B.Tech in Computer Science
+

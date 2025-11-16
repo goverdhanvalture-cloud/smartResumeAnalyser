@@ -1,0 +1,4 @@
+Emily Davis
+Skills: HTML, CSS, JavaScript, React
+Experience: 2 years as Frontend Developer
+Education: B.Sc in Information Technology

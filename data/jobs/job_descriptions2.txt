@@ -1,0 +1,5 @@
+Looking for a Python developer with skills in:
+- Python
+- Machine Learning
+- Data Analysis
+- Communication

@@ -1,0 +1,4 @@
+Jane Smith
+Skills: Java, SQL, Excel, Teamwork
+Experience: 3 years as Software Engineer
+Education: B.Tech in Information Technology
